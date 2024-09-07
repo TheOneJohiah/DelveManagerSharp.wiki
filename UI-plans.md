@@ -15,5 +15,7 @@
 * These rooms should hold either visible or hidden monsters, as well as items/objects, that the players can interact with
 
 ###  Behaviors:
-* When all creatures have a selected action:
-Time should increment, calculations on actions should be performed, and this will continue until one or multiple entities have no selected action
+When all creatures have a selected action:
+* Time should increment
+* Calculations on actions should be performed
+* This will continue until one or multiple entities have no selected action
